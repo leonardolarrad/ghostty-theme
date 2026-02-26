@@ -1,0 +1,28 @@
+{
+  "name": "ghostty-theme",
+  "displayName": "Ghostty",
+  "description": "A dark color theme inspired by Ghostty terminal's default palette.",
+  "version": "1.0.0",
+  "publisher": "Leonardo Larrad",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ghostty",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ghostty-color-theme.json"
+      }
+    ]
+  },
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "license": "MIT"
+}
