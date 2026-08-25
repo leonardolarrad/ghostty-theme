@@ -283,6 +283,18 @@
         },
         {
             "scope": [
+                "comment.keyword.feat",
+                "comment.keyword.feature",
+                "keyword.other.feat",
+                "keyword.other.feature"
+            ],
+            "settings": {
+                "foreground": "#8abeb7",
+                "fontStyle": "bold"
+            }
+        },
+        {
+            "scope": [
                 "string",
                 "string.quoted",
                 "string.template",
@@ -297,6 +309,10 @@
                 "constant.numeric",
                 "constant.numeric.integer",
                 "constant.numeric.float",
+                "constant.numeric.hex",
+                "constant.numeric.octal",
+                "constant.numeric.binary",
+                "constant.numeric.other"
             ],
             "settings": {
                 "foreground": "#b9ca4a"
@@ -304,11 +320,8 @@
         },
         {
             "scope": [
-                "constant.numeric.hex",
-                "constant.numeric.octal",
-                "constant.numeric.binary",
                 "constant.numeric.suffix",
-                "keyword.other.unit",
+                "keyword.other.unit"
             ],
             "settings": {
                 "foreground": "#b4bd6873"
@@ -571,6 +584,29 @@
         // ── Python ──────────────────────────────────────────────
         {
             "scope": [
+                "string.quoted.docstring.multi.python",
+                "string.quoted.docstring.single.python",
+                "string.quoted.multi.python",
+                "string.quoted.triple.python",
+                "string.quoted.docstring.multi.python punctuation.definition.string.python",
+                "string.quoted.docstring.multi.python punctuation.definition.string.begin.python",
+                "string.quoted.docstring.multi.python punctuation.definition.string.end.python",
+                "string.quoted.docstring.single.python punctuation.definition.string.python",
+                "string.quoted.docstring.single.python punctuation.definition.string.begin.python",
+                "string.quoted.docstring.single.python punctuation.definition.string.end.python",
+                "string.quoted.multi.python punctuation.definition.string.python",
+                "string.quoted.multi.python punctuation.definition.string.begin.python",
+                "string.quoted.multi.python punctuation.definition.string.end.python",
+                "string.quoted.triple.python punctuation.definition.string.python",
+                "string.quoted.triple.python punctuation.definition.string.begin.python",
+                "string.quoted.triple.python punctuation.definition.string.end.python"
+            ],
+            "settings": {
+                "foreground": "#8abeb7"
+            }
+        },
+        {
+            "scope": [
                 "variable.parameter.function.python"
             ],
             "settings": {
@@ -773,7 +809,9 @@
         "method": "#eaeaea",
         "macro": "#c397d8",
         "comment": "#4b5263",
+        "comment.documentation": "#f0c674",
         "string": "#c397d8",
+        "string.documentation": "#f0c674",
         "keyword": "#8abeb7",
         "number": "#b9ca4a",
         "regexp": "#b9ca4a",
