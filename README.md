@@ -25,13 +25,13 @@ Built from Ghostty's authentic 16-color default palette, this theme covers:
 |-------|---------|------|
 | ⬛ | `#282c34` | Background |
 | ⬜ | `#eaeaea` | Foreground |
-| 🟥 | `#cc6666` | Red (tags, this/self) |
+| 🟥 | `#cc6666` | Red (functions, tags, this/self) |
 | 🟩 | `#b5bd68` | Green (git added) |
 | 🟨 | `#f0c674` | Yellow (types, classes) |
 | 🟦 | `#81a2be` | Blue (links, git modified) |
 | 🟪 | `#b294bb` | Magenta |
 | 🩵 | `#8abeb7` | Cyan (CSS props) |
-| 🔲 | `#70c0b1` | Bright Cyan (keywords, functions) |
+| 🔲 | `#70c0b1` | Bright Cyan (keywords) |
 | 🟣 | `#c397d8` | Bright Magenta (strings) |
 | 🟢 | `#b9ca4a` | Bright Green (numbers) |
 | ⬜ | `#666666` | Bright Black (comments) |

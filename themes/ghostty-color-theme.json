@@ -382,12 +382,15 @@
         {
             "scope": [
                 "entity.name.function",
+                "entity.name.function.member",
                 "meta.function-call",
                 "support.function",
+                "support.function.builtin",
+                "variable.function",
                 "meta.function-call entity.name.function"
             ],
             "settings": {
-                "foreground": "#eaeaea"
+                "foreground": "#cc6666"
             }
         },
         // ── Classes & Types ─────────────────────────────────────
@@ -503,7 +506,14 @@
         },
         {
             "scope": [
-                "support.function.misc.css",
+                "support.function.misc.css"
+            ],
+            "settings": {
+                "foreground": "#cc6666"
+            }
+        },
+        {
+            "scope": [
                 "keyword.other.unit.css"
             ],
             "settings": {
@@ -624,10 +634,12 @@
         },
         {
             "scope": [
-                "meta.function-call.generic.python"
+                "meta.function-call.generic.python",
+                "support.function.builtin.python",
+                "support.function.magic.python"
             ],
             "settings": {
-                "foreground": "#eaeaea"
+                "foreground": "#cc6666"
             }
         },
         // ── Rust ────────────────────────────────────────────────
@@ -805,8 +817,8 @@
         "enumMember": "#eaeaea",
         "variable.constant": "#eaeaea",
         "decorator": "#f0c674",
-        "function": "#eaeaea",
-        "method": "#eaeaea",
+        "function": "#cc6666",
+        "method": "#cc6666",
         "macro": "#c397d8",
         "comment": "#4b5263",
         "comment.documentation": "#f0c674",
